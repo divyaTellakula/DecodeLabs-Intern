@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechNova – Build faster, smarter, together. Modern full-stack solutions for ambitious teams." />
+  <title>TechNova – Modern Tech Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header" id="header" role="banner">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#hero" class="nav__logo" aria-label="TechNova home">
+        <span class="nav__logo-mark" aria-hidden="true">⬡</span>
+        TechNova
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-controls="navMenu" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu" role="list">
+        <li><a href="#features" class="nav__link">Features</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <span class="hero__eyebrow">Batch 2026 · Full Stack Internship</span>
+        <h1 class="hero__heading" id="hero-heading">
+          Build the web.<br />
+          <em class="hero__heading-accent">Own the stack.</em>
+        </h1>
+        <p class="hero__subtext">
+          TechNova helps ambitious developers ship production-ready interfaces
+          and APIs—fast, clean, and accessible by default.
+        </p>
+        <div class="hero__actions">
+          <a href="#features" class="btn btn--primary">Explore Features</a>
+          <a href="#about" class="btn btn--ghost">Learn More</a>
+        </div>
+
+        <div class="hero__stats" role="list" aria-label="Key statistics">
+          <div class="hero__stat" role="listitem">
+            <span class="hero__stat-number">99<span aria-hidden="true">%</span></span>
+            <span class="hero__stat-label">Uptime SLA</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat" role="listitem">
+            <span class="hero__stat-number">2x</span>
+            <span class="hero__stat-label">Faster deploys</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat" role="listitem">
+            <span class="hero__stat-number">500<span aria-hidden="true">+</span></span>
+            <span class="hero__stat-label">Dev teams</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <header class="section__header">
+          <span class="section__eyebrow">What we offer</span>
+          <h2 class="section__heading" id="features-heading">Everything you need to ship</h2>
+          <p class="section__subtext">
+            A tightly integrated toolkit covering the full development lifecycle—
+            from first commit to production monitoring.
+          </p>
+        </header>
+
+        <div class="features__grid" role="list">
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Responsive Layout Engine</h3>
+            <p class="feature-card__desc">
+              Mobile-first grids with CSS Grid and Flexbox that adapt fluidly across every viewport—phones, tablets, and widescreen desktops.
+            </p>
+            <span class="feature-card__tag">Frontend</span>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">REST API Framework</h3>
+            <p class="feature-card__desc">
+              Express-based endpoints with input validation, proper HTTP status codes, and structured JSON responses—ready for production from day one.
+            </p>
+            <span class="feature-card__tag">Backend</span>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Accessibility First</h3>
+            <p class="feature-card__desc">
+              Semantic HTML5 landmarks, ARIA roles, keyboard navigation, and WCAG-compliant contrast ratios baked into every component.
+            </p>
+            <span class="feature-card__tag">A11y</span>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Performance Monitoring</h3>
+            <p class="feature-card__desc">
+              Track Core Web Vitals—LCP, CLS, and FID—with automated audits and threshold alerts so you ship fast and stay fast.
+            </p>
+            <span class="feature-card__tag">DevOps</span>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Data Validation Layer</h3>
+            <p class="feature-card__desc">
+              Syntactic and semantic validation at every API boundary. Malformed payloads return descriptive 400 errors before they touch your database.
+            </p>
+            <span class="feature-card__tag">Backend</span>
+          </article>
+
+          <article class="feature-card" role="listitem">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="feature-card__title">Team Collaboration</h3>
+            <p class="feature-card__desc">
+              Git-first workflows, branch previews, and shared design tokens keep your team in sync whether you're remote or in the office.
+            </p>
+            <span class="feature-card__tag">Workflow</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container about__container">
+        <div class="about__visual" aria-hidden="true">
+          <div class="about__code-block">
+            <div class="about__code-header">
+              <span class="about__code-dot about__code-dot--red"></span>
+              <span class="about__code-dot about__code-dot--yellow"></span>
+              <span class="about__code-dot about__code-dot--green"></span>
+              <span class="about__code-filename">server.js</span>
+            </div>
+            <pre class="about__code"><code><span class="tok-kw">const</span> <span class="tok-var">express</span> = <span class="tok-fn">require</span>(<span class="tok-str">'express'</span>);
+<span class="tok-kw">const</span> <span class="tok-var">app</span> = <span class="tok-fn">express</span>();
+
+<span class="tok-var">app</span>.<span class="tok-fn">get</span>(<span class="tok-str">'/students'</span>, (req, res) => {
+  res.<span class="tok-fn">status</span>(<span class="tok-num">200</span>).<span class="tok-fn">json</span>({
+    success: <span class="tok-bool">true</span>,
+    data: students
+  });
+});
+
+<span class="tok-var">app</span>.<span class="tok-fn">post</span>(<span class="tok-str">'/students'</span>, (req, res) => {
+  <span class="tok-kw">const</span> { name, course } = req.body;
+  <span class="tok-kw">if</span> (!name || !course) {
+    <span class="tok-kw">return</span> res.<span class="tok-fn">status</span>(<span class="tok-num">400</span>).<span class="tok-fn">json</span>({
+      error: <span class="tok-str">'All fields required'</span>
+    });
+  }
+  <span class="tok-cm">// ... create student</span>
+});</code></pre>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <span class="section__eyebrow">About TechNova</span>
+          <h2 class="section__heading" id="about-heading">
+            Built by developers,<br />for developers.
+          </h2>
+          <p class="about__text">
+            TechNova started as a DecodeLabs internship project in 2026. We set out to prove that clean, production-quality full-stack code doesn't require frameworks—just mastery of the fundamentals.
+          </p>
+          <p class="about__text">
+            Today we're a platform used by hundreds of engineering teams who value semantic HTML, RESTful API design, and performance that holds under real-world load.
+          </p>
+          <ul class="about__pillars" role="list" aria-label="Our core principles">
+            <li class="about__pillar">
+              <svg class="about__pillar-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0z"/></svg>
+              Mobile-first, always
+            </li>
+            <li class="about__pillar">
+              <svg class="about__pillar-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0z"/></svg>
+              No frameworks — master the fundamentals
+            </li>
+            <li class="about__pillar">
+              <svg class="about__pillar-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.75.75 0 0 1 1.06-1.06L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0z"/></svg>
+              Validate everything, trust nothing
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__container">
+        <header class="section__header">
+          <span class="section__eyebrow">Get in touch</span>
+          <h2 class="section__heading" id="contact-heading">Start building today</h2>
+          <p class="section__subtext">
+            Drop us a message and we'll get back to you within one business day.
+          </p>
+        </header>
+
+        <form class="contact__form" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form__row">
+            <div class="form__group">
+              <label class="form__label" for="name">Full name <span class="form__required" aria-hidden="true">*</span></label>
+              <input
+                class="form__input"
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Divya Sharma"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="name-error"
+              />
+              <span class="form__error" id="name-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="email">Email address <span class="form__required" aria-hidden="true">*</span></label>
+              <input
+                class="form__input"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="divya@example.com"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-error"
+              />
+              <span class="form__error" id="email-error" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="subject">Subject <span class="form__required" aria-hidden="true">*</span></label>
+            <input
+              class="form__input"
+              type="text"
+              id="subject"
+              name="subject"
+              placeholder="I'd like to learn more about…"
+              required
+              aria-required="true"
+              aria-describedby="subject-error"
+            />
+            <span class="form__error" id="subject-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group">
+            <label class="form__label" for="message">Message <span class="form__required" aria-hidden="true">*</span></label>
+            <textarea
+              class="form__input form__textarea"
+              id="message"
+              name="message"
+              placeholder="Tell us what you're working on…"
+              rows="5"
+              required
+              aria-required="true"
+              aria-describedby="message-error"
+            ></textarea>
+            <span class="form__error" id="message-error" role="alert" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span class="btn__text">Send Message</span>
+            <svg class="btn__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path d="M10.894 2.553a1 1 0 0 0-1.788 0l-7 14a1 1 0 0 0 1.169 1.409l5-1.429A1 1 0 0 0 9 15.571V11a1 1 0 1 1 2 0v4.571a1 1 0 0 0 .725.962l5 1.428a1 1 0 0 0 1.17-1.408l-7-14z"/>
+            </svg>
+          </button>
+
+          <div class="form__success" id="formSuccess" role="status" aria-live="polite" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Message sent! We'll be in touch soon.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__container">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo footer__logo" aria-label="TechNova home">
+          <span class="nav__logo-mark" aria-hidden="true">⬡</span> TechNova
+        </a>
+        <p class="footer__tagline">Built for the Batch 2026 DecodeLabs internship programme.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <ul role="list">
+          <li><a href="#features" class="footer__link">Features</a></li>
+          <li><a href="#about" class="footer__link">About</a></li>
+          <li><a href="#contact" class="footer__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__meta">
+        <p class="footer__copy">© 2026 TechNova · Powered by DecodeLabs</p>
+        <p class="footer__copy">Made with HTML5, CSS3 &amp; Vanilla JS — no frameworks</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a href="#header" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
