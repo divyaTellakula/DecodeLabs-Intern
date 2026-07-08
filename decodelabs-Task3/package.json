@@ -1,0 +1,16 @@
+{
+  "name": "skill-journal",
+  "version": "1.0.0",
+  "description": "Simple CRUD App using HTML, CSS, JS, Node.js, Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.2"
+  }
+}
